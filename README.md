@@ -47,6 +47,22 @@ python app.py
 6. Search by title or category.
 7. Delete an item and confirm it disappears.
 
+
+## Screenshots
+
+### Dashboard
+![Dashboard](dashboard.png)<img width="827" height="424" alt="Dashboard (3)" src="https://github.com/user-attachments/assets/8f4cb64c-823f-4e24-ae45-c55a4ab10a4d" />
+ 
+
+
+### Quality check
+![Quality check](check.png) <img width="692" height="380" alt="check" src="https://github.com/user-attachments/assets/2ad622cd-d15f-4c73-8a5e-c9134f8ca742" />
+
+
+### Gemini AI review
+![Gemini AI review](ai.png)<img width="749" height="395" alt="ai" src="https://github.com/user-attachments/assets/f3778407-f84c-426c-939e-ab3db48614c0" />
+
+
 ## Project structure
 ```
 ContentFlow-AI/
